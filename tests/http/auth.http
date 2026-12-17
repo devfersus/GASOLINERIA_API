@@ -1,0 +1,15 @@
+﻿@base = http://localhost:5000/api/v1
+
+### Login
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{
+  "alias": "admin",
+  "password": "admin123"
+}
+
+### Obtener usuario actual
+# @name login
+GET {{base}}/auth/me
+Authorization: Bearer {{login.response.body.token}}

@@ -1,0 +1,29 @@
+﻿@base = http://localhost:5000/api/v1
+@token = TU_TOKEN_AQUI
+
+### Crear solicitud
+POST {{base}}/solicitudes
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "carpetaId": 1,
+  "trabajadorId": 1,
+  "observacion": "Solicitud de prueba",
+  "detalles": [
+    { "productoId": 1, "cantidad": 2, "observacion": null }
+  ]
+}
+
+### Listar solicitudes
+GET {{base}}/solicitudes?page=1&pageSize=20&estado=PENDIENTE
+Authorization: Bearer {{token}}
+
+### Aceptar solicitud
+POST {{base}}/solicitudes/1/transicion
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "accion": "Aceptar"
+}

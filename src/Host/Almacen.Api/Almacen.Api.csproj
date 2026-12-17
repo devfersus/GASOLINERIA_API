@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetCore.HealthChecks.NpgSql" Version="8.0.2" />
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="8.0.11" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.3" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Modules\Combustible\Combustible.Api\Combustible.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Combustible\Combustible.Infrastructure\Combustible.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Maquinaria\Maquinaria.Api\Maquinaria.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Maquinaria\Maquinaria.Infrastructure\Maquinaria.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Compras\Compras.Api\Compras.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Compras\Compras.Infrastructure\Compras.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Almacen\Almacen.Infrastructure\Almacen.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Inventario\Inventario.Api\Inventario.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Inventario\Inventario.Infrastructure\Inventario.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Personas\Personas.Api\Personas.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Personas\Personas.Infrastructure\Personas.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Seguridad\Seguridad.Api\Seguridad.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Seguridad\Seguridad.Infrastructure\Seguridad.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Catalogo\Catalogo.Api\Catalogo.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Catalogo\Catalogo.Infrastructure\Catalogo.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Almacen\Almacen.Api\Almacen.Endpoints.csproj" />
+  </ItemGroup>
+
+</Project>
